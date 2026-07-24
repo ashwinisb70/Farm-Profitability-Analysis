@@ -93,22 +93,4 @@ Farming is not profitable in most of these cases, driven primarily by high culti
 
 ---
 
-## 📁 Project Structure
 
-```
-Farm-Profitability-Analysis/
-├── data/
-│   ├── agri_data.csv       # raw dataset
-│   └── cleaned_data.csv    # cleaned + feature-engineered output
-├── analysis.ipynb          # main notebook: EDA + ML
-├── requirements.txt
-├── pbi.png                 # Power BI dashboard screenshot
-└── README.md
-```
-
-## ▶️ How to Run
-
-```bash
-pip install -r requirements.txt
-jupyter notebook analysis.ipynb
-```
